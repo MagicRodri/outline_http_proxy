@@ -30,7 +30,7 @@ import (
 
 func main() {
 	transportFlag := flag.String("transport", "", "Transport config")
-	addrFlag := flag.String("listen", "localhost:3128", "Local proxy address")
+	addrFlag := flag.String("listen", "0.0.0.0:3128", "Local proxy address")
 	urlProxyPrefixFlag := flag.String("urlProxyPrefix", "/proxy", "Path where to run the URL proxy. Set to empty (\"\") to disable it.")
 	flag.Parse()
 
